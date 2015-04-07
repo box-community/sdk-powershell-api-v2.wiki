@@ -9,3 +9,6 @@ No. The Box Powershell SDK v2 doesn't communicate directly with Active Directory
 
 ##How come you don't use ConvertTo-JSON?##
 I ran into issues when building a string and getting it converted using the ConvertTo-JSON cmdlet. It appears to be isolated nested JSON and related to the way either quotes or new lines are handled. I decided to stick with building JSON by hand for now.
+
+##I think I found a bug...##
+If you tried something and it isn't working as expected I'd like to know about it. You can create an issue and view existing issues in the [Issue Tracker](https://github.com/box-community/box-powershell-sdk-v2/issues).
