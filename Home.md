@@ -10,8 +10,8 @@ Many enterprises already have an Active Directory infrastructure in place.  In a
 ##[[Cmdlets Implemented]]
 View a list of cmdlets that are available.
 
-##Samples
-The example file provides some walkthroughs of using the Box Powershell module. Before using any of the cmdlets in the module must first be imported (Import-Module <path to Box.psm1>).
+##[[Samples]]
+Powershell examples that show ways of using the Box Powershell DSK v2 as a module. Before using any of the cmdlets in the module must first be imported (Import-Module <path to Box.psm1>).
 
 ##[[Common Questions]]
 View some common questions about the SDK
