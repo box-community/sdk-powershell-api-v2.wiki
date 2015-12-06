@@ -1,6 +1,6 @@
 Welcome to the Box Powershell SDK (v2) wiki!
 
-##What is the box?
+##What is the box Box Powershell SDK?
 Box Powershell SDK is a Powershell module that leverages the Box REST API allowing Box Enterprise customers to manage their users and groups through Powershell.  It is ideal for those that are already familiar with using Powershell to manage Active Directory and that do not want to develop their own REST API integration.
 The SDK does require a developer account and an app created within your Box Enterprise implementation. For information on how to get started with a Box developer account, visit https://developers.box.com/.
 
